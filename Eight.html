@@ -1,0 +1,28 @@
+<script>
+    // Global scope
+    // JS follows interpreter
+    // Printing Data
+    document.write("Hello");
+
+    // Variables
+    // Datatype declaration is not needed.
+    // var , let, const
+    // Scope of variables
+    var a = 5;
+    var b = 6;
+
+    const c = 0;
+    let d = 8; // It is scope dependent 
+    d = 10;
+    //c = 9; // Error in this line
+    b = 9;
+    var b = 17;
+    document.write("<br>");
+    // document.write(a + b + c + d);
+    //             5 + 9 + 0 + 8  
+    document.write("<br>");
+    if (a < b) {
+        let d = 12; // It doesnt create any issues for redeclaration.
+        document.write(a + b + c + d);
+    }
+</script>
