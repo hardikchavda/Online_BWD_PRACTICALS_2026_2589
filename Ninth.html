@@ -1,0 +1,43 @@
+<!-- Functions in JS-->
+
+<!-- 
+    Types of Functions in JS
+    
+    1. Built-In -> alert(), document.write()  
+    2. User Define ->  myFunction()
+ 
+    Declaration 
+
+    Keyword -> "function" in js.
+    No DT is required to before any function
+    Example:
+-->
+
+<input type="text" placeholder="Name">
+
+<input type="text" placeholder="Experiance">
+<button>Click</button>
+<br>
+
+<script>
+    //   function myFunction() //Simple Function
+    //   {
+    //     //Statements
+    //     return "This is called using function using JS.";
+    //   }
+    //   //Calling a function
+    //   var data = myFunction();
+
+    //   document.write(data);
+
+    //   Passing Parameters/Arguments to functions
+    //   Default arguments
+    //   Type Conversion happens automatically.
+    function ArgumentFunction(name, exp = "2") {
+        return "My name is " + name + " and my experiance is " + exp + " years";
+    }
+    // write function converts everything to string.
+
+    document.write(ArgumentFunction("Hardik", 19.5));
+
+</script>
